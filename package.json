@@ -1,0 +1,15 @@
+{
+  "name": "cc-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/server",
+    "packages/client"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w packages/server\" \"npm run dev -w packages/client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
